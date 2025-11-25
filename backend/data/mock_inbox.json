@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "sender": "boss@company.com",
+    "subject": "Urgent: Q4 Report",
+    "body": "Hi, I need the Q4 report by EOD tomorrow. Please prioritize this.",
+    "timestamp": "2023-10-25T09:00:00",
+    "is_read": false
+  },
+  {
+    "id": 2,
+    "sender": "newsletter@techweekly.com",
+    "subject": "Tech Weekly: AI is taking over",
+    "body": "In this week's issue: AI agents, new GPUs, and more...",
+    "timestamp": "2023-10-25T10:00:00",
+    "is_read": true
+  },
+  {
+    "id": 3,
+    "sender": "spam@offers.com",
+    "subject": "You won a cruise!",
+    "body": "Click here to claim your free cruise vacation now!",
+    "timestamp": "2023-10-25T11:00:00",
+    "is_read": false
+  },
+  {
+    "id": 4,
+    "sender": "colleague@company.com",
+    "subject": "Lunch?",
+    "body": "Hey, want to grab lunch at the taco place today?",
+    "timestamp": "2023-10-25T11:30:00",
+    "is_read": true
+  },
+  {
+    "id": 5,
+    "sender": "client@bigcorp.com",
+    "subject": "Project Update Meeting",
+    "body": "Can we schedule a meeting for next Tuesday to discuss the project status?",
+    "timestamp": "2023-10-25T14:00:00",
+    "is_read": false
+  },
+  {
+    "id": 6,
+    "sender": "hr@company.com",
+    "subject": "Open Enrollment",
+    "body": "It's that time of year again! Open enrollment for benefits starts next week.",
+    "timestamp": "2023-10-26T09:00:00",
+    "is_read": false
+  },
+  {
+    "id": 7,
+    "sender": "jira@company.com",
+    "subject": "[JIRA] New Issue Assigned: BUG-123",
+    "body": "A new issue has been assigned to you. Priority: High.",
+    "timestamp": "2023-10-26T10:15:00",
+    "is_read": true
+  },
+  {
+    "id": 8,
+    "sender": "mom@family.com",
+    "subject": "Weekend plans",
+    "body": "Are you coming home this weekend? Let me know.",
+    "timestamp": "2023-10-26T18:00:00",
+    "is_read": false
+  },
+  {
+    "id": 9,
+    "sender": "amazon@orders.com",
+    "subject": "Your package has shipped",
+    "body": "Your order #12345 is on its way.",
+    "timestamp": "2023-10-27T08:00:00",
+    "is_read": true
+  },
+  {
+    "id": 10,
+    "sender": "recruiter@linkedin.com",
+    "subject": "Opportunity at Google",
+    "body": "I saw your profile and thought you'd be a great fit...",
+    "timestamp": "2023-10-27T13:00:00",
+    "is_read": false
+  },
+  {
+    "id": 11,
+    "sender": "team@slack.com",
+    "subject": "New login detected",
+    "body": "We detected a new login to your Slack account.",
+    "timestamp": "2023-10-27T15:00:00",
+    "is_read": true
+  },
+  {
+    "id": 12,
+    "sender": "billing@saas.com",
+    "subject": "Invoice #999",
+    "body": "Your monthly subscription has been renewed. Amount: $29.99",
+    "timestamp": "2023-10-28T01:00:00",
+    "is_read": false
+  }
+]
