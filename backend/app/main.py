@@ -18,6 +18,11 @@ app.include_router(prompts.router)
 app.include_router(emails.router)
 app.include_router(agent.router)
 
+@app.on_event("startup")
+def on_startup():
+    from app.init_db import init_db
+    init_db()
+
 @app.get("/")
 def read_root():
     return {"message": "Email Productivity Agent API is running"}
